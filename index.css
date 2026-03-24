@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-navy: #151e3f;
+  --color-primary-teal: #14b8a6;
+  --color-accent: #0f172a;
+  --color-success: #10b981;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans;
+  }
+}
